@@ -1012,7 +1012,7 @@ font-size: 13px;
 <div class="option" data-correct="false" onclick="selectOption(this, 's1Task1Options')" tabindex="0" role="radio">
 <div class="option-radio"></div>
 <div class="option-text">
-<div class="option-label">Тільки те, що написано українською</div>
+<div class="option-label">Необхідність підтвердити акаунт</div>
 </div>
 </div>
 <div class="option" data-correct="true" onclick="selectOption(this, 's1Task1Options')" tabindex="0" role="radio">
@@ -1372,12 +1372,9 @@ font-size: 13px;
 <div>
 <p class="mb-16"><strong>Знайди ознаки недостовірної інформації:</strong></p>
 <div class="task-options" id="s3Task2Options">
-<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
+<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
 <div class="option-checkbox"></div>
-<div class="option-text">
-<div class="option-label">✅ Написано українською мовою</div>
-<div class="option-explanation">❌ Мова не гарантує достовірність!</div>
-</div>
+<div class="option-label">🎥 У повідомленні згадано відео</div>
 </div>
 <div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
 <div class="option-checkbox"></div>
@@ -1658,7 +1655,7 @@ font-size: 13px;
 </div>
 <div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
 <div class="option-checkbox"></div>
-<div class="option-text"><div class="option-label">😰 Відчувати тривогу після перегляду новин</div></div>
+<div class="option-text"><div class="option-label">😰 Продовжувати читати новини, навіть коли вони викликають сильну тривогу.</div></div>
 </div>
 <div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
 <div class="option-checkbox"></div>
@@ -1728,16 +1725,16 @@ font-size: 13px;
 <div class="category-title">🔍 Що перевіряємо?</div>
 <div class="category-options">
 <div class="category-option" data-correct="false" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Чи гарний дизайн допису</div>
-<div class="category-option" data-correct="true" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Чи є підтвердження в інших офіційних джерелах</div>
+<div class="category-option" data-correct="false" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Чи багато користувачів його поширили</div>
 <div class="category-option" data-correct="true" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Чи є офіційне джерело (наприклад, сайт енергокомпанії)</div>
 </div>
 </div>
 <div class="category-block">
 <div class="category-title">⚠️ Ознаки фейку</div>
 <div class="category-options">
-<div class="category-option" data-correct="false" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Написано великими літерами</div>
-<div class="category-option" data-correct="true" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Немає конкретного джерела інформації</div>
-<div class="category-option" data-correct="true" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Слово «ТЕРМІНОВО» та заклик поширювати</div>
+<div class="category-option" data-correct="false" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Автор називає конкретну енергокомпанію.</div>
+<div class="category-option" data-correct="true" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Немає джерела, натомість є слово «ТЕРМІНОВО» і заклик поширювати.</div>
+<div class="category-option" data-correct="false" onclick="selectCategoryOption(this)" tabindex="0" role="radio">Допис містить точний час</div>
 </div>
 </div>
 <div id="s5Task1Feedback" class="feedback" style="display:none;"></div>
@@ -1915,9 +1912,9 @@ font-size: 13px;
 </div>
 </div>
 <div class="tip-card">
-💡 <strong>Це лише початок!</strong><br>
-🔄 Спробуй пройти тренажер ще раз — наступного разу результат буде кращим!<br>
-🚀 Кожна спроба наближає тебе до розуміння цифрової безпеки.
+💡 <strong>Кожен новий крок відкриває нові можливості.</strong><br>
+🌱 Знання, уважність і практика допомагають досягати успіху.<br>
+🚀 Продовжуй навчатися, і твої вміння ставатимуть ще сильнішими.
 </div>
 <div class="navigation">
 <button class="btn btn-warning" onclick="resetProgress()">🔄 Пройти ще раз</button>
@@ -2740,7 +2737,7 @@ const videoZone = document.getElementById('s3VideoZone');
 const feedback = document.getElementById('s3Task1Feedback');
 feedback.style.display = 'block';
 let allCorrect = true;
-let totalItems = 6;
+let totalItems = 9;
 let correctPlaced = 0;
 Array.from(textZone.querySelectorAll('.drag-item')).forEach(item => {
 if (item.dataset.category === 'text') {
